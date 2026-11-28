@@ -50,6 +50,7 @@ I’m a frontend-leaning full-stack developer focused on building clean, respons
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=lalitya31&theme=github_dark" height="170"/>
 </p>
 
+<img src="koi/koi.gif" width="256" alt="My GitHub koi" />
 
 ## 🌐 Connect With Me
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lalitya-dodla-078aa5367/)
