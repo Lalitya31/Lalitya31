@@ -1,6 +1,6 @@
 
 ## Hi, I’m Lalitya 
-<img src="koi/koi.gif" width="256" alt="My GitHub koi" /> <img src="koi/koi.gif" width="256" alt="My GitHub koi" /> <img src="koi/koi.gif" width="256" alt="My GitHub koi" /> <img src="koi/koi.gif" width="256" alt="My GitHub koi" /> <img src="koi/koi.gif" width="256" alt="My GitHub koi" /> <img src="koi/koi.gif" width="256" alt="My GitHub koi" />
+<img src="koi/koi.gif" width="256" alt="My GitHub koi" /> <img src="koi/koi.gif" width="256" alt="My GitHub koi" /> <img src="koi/koi.gif" width="256" alt="My GitHub koi" /> 
 
 
 
