@@ -1,7 +1,10 @@
 
 ## Hi, I’m Lalitya 
-<img src="koi/koi.gif" width="256" alt="My GitHub koi" /> <img src="koi/koi.gif" width="256" alt="My GitHub koi" /> <img src="koi/koi.gif" width="256" alt="My GitHub koi" /> 
-
+<p align="center">
+  <a href="https://github.com/PramudithaN/git-tulkun">
+    <img src="https://raw.githubusercontent.com/Lalitya31/Lalitya31/output/tulkun/tulkun.gif" width="280" alt="Lalitya31's git-tulkun" />
+  </a>
+</p>
 
 
 
