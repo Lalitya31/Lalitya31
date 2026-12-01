@@ -1,31 +1,17 @@
-name: Draw Koi
+name: Update Tulkun
 
 on:
-  schedule:
-    - cron: '15 0 * * *' # Runs nightly just after midnight UTC
-  workflow_dispatch:       # Allows manual triggering
-  push:
-    paths:
-      - '.github/workflows/koi.yml'
+  schedule: [{ cron: "0 0 * * *" }]
+  workflow_dispatch:
+  push: { branches: [main] }
 
 permissions:
   contents: write
 
 jobs:
-  draw-koi:
+  tulkun:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-
-      - name: Generate koi
-        uses: yalongwastaken/git-koi@v1
+      - uses: PramudithaN/git-tulkun@v1
         with:
-          body: white # Options: white, black, asagi, tea, gold, platinum
-
-      - name: Commit koi
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add koi/
-          git diff --staged --quiet || git commit -m "koi: draw the day's koi"
-          git push
+          view: breach
