@@ -14,4 +14,4 @@ jobs:
     steps:
       - uses: PramudithaN/git-tulkun@v1
         with:
-          view: breach
+          view: side
