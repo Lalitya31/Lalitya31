@@ -15,6 +15,7 @@
 </p>
 I’m a frontend-leaning full-stack developer focused on building clean, responsive, and functional web applications.
 
+
 ### What I work on
 - Frontend development using HTML, CSS, JavaScript
 - UI/UX-driven interfaces with attention to usability
